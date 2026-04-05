@@ -3,37 +3,59 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Basic Calculator</title>
+  <title>Scientific Calculator</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <div class="calc">
     <div id="display" class="display">0</div>
-    <div class="keys">
-      <button data-action="clear" class="wide">C</button>
-      <button data-action="back">←</button>
-      <button data-action="op">÷</button>
 
+    <div class="keys">
+      <!-- functions -->
+      <button data-action="func">sin</button>
+      <button data-action="func">cos</button>
+      <button data-action="func">tan</button>
+      <button data-action="func">ln</button>
+      <button data-action="func">log</button>
+      <button data-action="func">sqrt</button>
+
+      <!-- constants / controls -->
+      <button data-action="const">pi</button>
+      <button data-action="const">e</button>
+      <button data-action="paren">(</button>
+      <button data-action="paren">)</button>
+      <button data-action="back">←</button>
+      <button data-action="clear">C</button>
+
+      <!-- numbers + ops -->
       <button>7</button>
       <button>8</button>
       <button>9</button>
-      <button data-action="op">×</button>
+      <button data-action="op">÷</button>
+      <button data-action="op">^</button>
+      <button data-action="func">exp</button>
 
       <button>4</button>
       <button>5</button>
       <button>6</button>
-      <button data-action="op">−</button>
+      <button data-action="op">×</button>
+      <button data-action="op">%</button>
+      <button data-action="func">abs</button>
 
       <button>1</button>
       <button>2</button>
       <button>3</button>
-      <button data-action="op">+</button>
+      <button data-action="op">−</button>
+      <button data-action="ans">Ans</button>
+      <button data-action="dot">.</button>
 
-      <button>0</button>
-      <button>.</button>
-      <button data-action="equals" class="wide">=</button>
+      <button class="wide">0</button>
+      <button data-action="dot">.</button>
+      <button data-action="op">+</button>
+      <button data-action="equals" class="equals">=</button>
     </div>
   </div>
+
   <script src="script.js"></script>
 </body>
 </html>

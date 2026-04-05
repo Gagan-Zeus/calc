@@ -8,7 +8,7 @@ body{
   margin:0;
 }
 .calc{
-  width:320px;
+  width:560px;
   background:#1f2937;
   padding:16px;
   border-radius:12px;
@@ -17,37 +17,46 @@ body{
 .display{
   background:#000;
   color:#fff;
-  font-size:2rem;
+  font-size:1.75rem;
   text-align:right;
   padding:12px;
   border-radius:6px;
   margin-bottom:12px;
-  min-height:48px;
+  min-height:56px;
   overflow:hidden;
   word-wrap:break-word;
 }
 .keys{
   display:grid;
-  grid-template-columns:repeat(4,1fr);
+  grid-template-columns:repeat(6,1fr);
   gap:8px;
 }
 button{
-  font-size:1.25rem;
-  padding:14px;
+  font-size:1.05rem;
+  padding:12px;
   border-radius:8px;
   border:0;
   background:#e5e7eb;
   cursor:pointer;
+  color:#111827;
 }
 button[data-action="op"]{
   background:#fb923c;
   color:#fff;
 }
+button[data-action="func"]{
+  background:#7c3aed;
+  color:#fff;
+}
 button[data-action="equals"]{
   background:#3b82f6;
   color:#fff;
-  grid-column:span 1;
+  grid-column: span 2;
 }
 button.wide{
-  grid-column:span 2;
+  grid-column: span 2;
+}
+button[data-action="clear"], button[data-action="back"]{
+  background:#ef4444;
+  color:#fff;
 }
