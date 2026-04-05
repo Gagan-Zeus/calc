@@ -8,16 +8,18 @@ body{
   margin:0;
 }
 .calc{
-  width:560px;
-  background:#1f2937;
+  width:640px;
+  background:#111827;
   padding:16px;
   border-radius:12px;
   box-shadow:0 10px 30px rgba(0,0,0,0.25);
 }
+.top-row{display:flex;justify-content:space-between;color:#e5e7eb;margin-bottom:8px;align-items:center}
+.model{font-weight:600}
 .display{
   background:#000;
   color:#fff;
-  font-size:1.75rem;
+  font-size:1.25rem;
   text-align:right;
   padding:12px;
   border-radius:6px;
@@ -32,31 +34,19 @@ body{
   gap:8px;
 }
 button{
-  font-size:1.05rem;
-  padding:12px;
+  font-size:0.95rem;
+  padding:10px;
   border-radius:8px;
   border:0;
   background:#e5e7eb;
   cursor:pointer;
   color:#111827;
 }
-button[data-action="op"]{
-  background:#fb923c;
-  color:#fff;
-}
-button[data-action="func"]{
-  background:#7c3aed;
-  color:#fff;
-}
-button[data-action="equals"]{
-  background:#3b82f6;
-  color:#fff;
-  grid-column: span 2;
-}
-button.wide{
-  grid-column: span 2;
-}
-button[data-action="clear"], button[data-action="back"]{
-  background:#ef4444;
-  color:#fff;
-}
+button[data-action="op"]{ background:#fb923c; color:#fff; }
+button[data-action="func"]{ background:#7c3aed; color:#fff; }
+button[data-action="equals"]{ background:#3b82f6; color:#fff; grid-column: span 1; }
+button.wide{ grid-column: span 2; }
+button[data-action="clear"], button[data-action="back"]{ background:#ef4444; color:#fff; }
+button[data-action="modeInfo"]{ background:#94a3b8; color:#fff }
+
+@media (max-width:700px){ .calc{ width:95vw } }

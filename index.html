@@ -3,56 +3,87 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Scientific Calculator</title>
+  <title>fx-991ES PLUS (Replica) — Scientific Calculator</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <div class="calc">
+    <div class="top-row">
+      <div class="model">fx-991ES PLUS — Replica</div>
+      <div class="mode">
+        Mode: <select id="modeSelect"><option value="COMP">COMP</option><option value="STAT">STAT</option><option value="MATRIX">MATRIX</option><option value="BASE">BASE-N</option></select>
+        <label><input type="checkbox" id="degToggle" checked> DEG</label>
+      </div>
+    </div>
+
     <div id="display" class="display">0</div>
 
     <div class="keys">
-      <!-- functions -->
+      <!-- functions row 1 -->
       <button data-action="func">sin</button>
       <button data-action="func">cos</button>
       <button data-action="func">tan</button>
+      <button data-action="func">asin</button>
+      <button data-action="func">acos</button>
+      <button data-action="func">atan</button>
+
+      <!-- row 2 -->
       <button data-action="func">ln</button>
       <button data-action="func">log</button>
       <button data-action="func">sqrt</button>
-
-      <!-- constants / controls -->
+      <button data-action="func">^</button>
+      <button data-action="func">exp</button>
       <button data-action="const">pi</button>
-      <button data-action="const">e</button>
-      <button data-action="paren">(</button>
-      <button data-action="paren">)</button>
-      <button data-action="back">←</button>
-      <button data-action="clear">C</button>
 
-      <!-- numbers + ops -->
+      <!-- row 3 -->
+      <button data-action="stat">Σx</button>
+      <button data-action="stat">Σx²</button>
+      <button data-action="stat">n</button>
+      <button data-action="op">+</button>
+      <button data-action="op">−</button>
+      <button data-action="op">×</button>
+
+      <!-- row 4 -->
+      <button data-action="mtrx">MatA</button>
+      <button data-action="mtrx">MatB</button>
+      <button data-action="mtrx">MatC</button>
+      <button data-action="op">÷</button>
+      <button data-action="op">%</button>
+      <button data-action="func">Ans</button>
+
+      <!-- numbers -->
       <button>7</button>
       <button>8</button>
       <button>9</button>
-      <button data-action="op">÷</button>
-      <button data-action="op">^</button>
-      <button data-action="func">exp</button>
+      <button data-action="paren">(</button>
+      <button data-action="paren">)</button>
+      <button data-action="back">←</button>
 
       <button>4</button>
       <button>5</button>
       <button>6</button>
-      <button data-action="op">×</button>
-      <button data-action="op">%</button>
-      <button data-action="func">abs</button>
+      <button data-action="fact">x!</button>
+      <button data-action="comb">nCr</button>
+      <button data-action="perm">nPr</button>
 
       <button>1</button>
       <button>2</button>
       <button>3</button>
-      <button data-action="op">−</button>
-      <button data-action="ans">Ans</button>
+      <button data-action="solve">SOLVE</button>
+      <button data-action="calc">CALC</button>
       <button data-action="dot">.</button>
 
       <button class="wide">0</button>
-      <button data-action="dot">.</button>
-      <button data-action="op">+</button>
+      <button data-action="base">BIN</button>
+      <button data-action="base">OCT</button>
+      <button data-action="base">HEX</button>
       <button data-action="equals" class="equals">=</button>
+
+      <button data-action="clear">C</button>
+      <button data-action="modeInfo">i</button>
+      <button data-action="mem">M+</button>
+      <button data-action="mem">MR</button>
+      <button data-action="mem">MC</button>
     </div>
   </div>
 
